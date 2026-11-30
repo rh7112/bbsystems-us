@@ -94,6 +94,12 @@
 				<a href="/#builds" class="transition hover:text-cyan-400">Builds</a>
 				<a href="/#service-area" class="transition hover:text-cyan-400">Service Area</a>
 				<a href="/contact" class="transition hover:text-cyan-400">Contact</a>
+				<a
+					href="https://raffle.bbsystems.us"
+					class="rounded-full bg-gradient-to-r from-red-500 to-green-500 px-3 py-1 font-semibold text-white transition hover:brightness-110"
+				>
+					PC Raffle
+				</a>
 			</nav>
 
 			<div class="hidden items-center gap-3 md:flex">
@@ -133,6 +139,13 @@
 				<a href="/#builds" class="rounded px-2 py-2 hover:bg-slate-900" onclick={() => (navOpen = false)}>Builds</a>
 				<a href="/#service-area" class="rounded px-2 py-2 hover:bg-slate-900" onclick={() => (navOpen = false)}>Service Area</a>
 				<a href="/contact" class="rounded px-2 py-2 hover:bg-slate-900" onclick={() => (navOpen = false)}>Contact</a>
+				<a
+					href="https://raffle.bbsystems.us"
+					class="rounded bg-gradient-to-r from-red-500 to-green-500 px-2 py-2 font-semibold text-white"
+					onclick={() => (navOpen = false)}
+				>
+					PC Raffle
+				</a>
 				<a href="tel:{phoneHref}" class="mt-2 rounded-full bg-cyan-500 px-4 py-2 text-center font-semibold text-slate-950">
 					Call/Text {phoneDisplay}
 				</a>
