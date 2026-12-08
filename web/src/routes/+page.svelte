@@ -56,7 +56,9 @@
 		{ src: '/images/gallery/build-rog.jpg', alt: 'Republic of Gamers themed build with a BBSystems.US decal' },
 		{ src: '/images/gallery/build-white.jpg', alt: 'All-white custom build with RGB fans' },
 		{ src: '/images/gallery/build-green-rgb.jpg', alt: 'Custom build with green RGB fan lighting' },
-		{ src: '/images/gallery/build-red-rgb.jpg', alt: 'Custom build with red and rainbow RGB lighting' }
+		{ src: '/images/gallery/build-red-rgb.jpg', alt: 'Custom build with red and rainbow RGB lighting' },
+		{ src: '/images/gallery/raffle-white-build.jpg', alt: 'Bar 13 raffle build: white case with purple RGB fans and an Intel Arc graphics card' },
+		{ src: '/images/gallery/raffle-black-build.jpg', alt: 'Bar 13 raffle build: black case with rainbow RGB fans and an Intel Arc graphics card' }
 	];
 
 	const steps = [
